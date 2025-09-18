@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Berita</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f4f4f4;
+    }
+
+    /* HEADER */
+    header {
+      background: #cc0000;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #111;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #fff;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #cc0000;
+      border-bottom: 2px solid #cc0000;
+      padding-bottom: 3px;
+    }
+
+    /* SECTION */
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: 25px auto;
+      background: #fff;
+      border-radius: 6px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    }
+
+    section img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    section img:hover {
+      transform: scale(1.02);
+    }
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #cc0000;
+      border-left: 6px solid #cc0000;
+      padding-left: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      text-align: justify;
+      color: #333;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    footer strong {
+      color: #cc0000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg" alt="Logo CNN">
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#nasional">Nasional</a>
+    <a href="#olahraga">Olahraga</a>
+    <a href="#teknologi">Teknologi</a>
+  </nav>
+
+  <section id="home">
+    <h2>Berita Utama Hari Ini</h2>
+    <img src="utama.jpg" alt="Berita Utama">
+    <p>
+      Pemerintah hari ini mengumumkan serangkaian kebijakan baru untuk mendorong pertumbuhan ekonomi nasional...
+    </p>
+    <p>
+      Selain itu, pemerintah juga menyiapkan insentif bagi pelaku usaha kecil menengah (UKM)...
+    </p>
+  </section>
+
+  <section id="nasional">
+    <h2>Berita Nasional</h2>
+    <img src="nasional.png" alt="Nasional">
+    <p>
+      Kementerian Pendidikan dan Kebudayaan resmi meluncurkan kurikulum baru yang menekankan...
+    </p>
+    <p>
+      Menteri Pendidikan menjelaskan bahwa siswa akan lebih banyak terlibat dalam praktik langsung...
+    </p>
+  </section>
+
+  <section id="olahraga">
+    <h2>Berita Olahraga</h2>
+    <img src="olahraga.jpg" alt="Olahraga">
+    <p>
+      Tim nasional Indonesia berhasil meraih kemenangan gemilang dalam laga persahabatan melawan tim kuat dari Asia Timur...
+    </p>
+    <p>
+      Pelatih timnas mengapresiasi semangat juang para pemain muda yang dinilai mampu memberikan energi baru...
+    </p>
+  </section>
+
+  <section id="teknologi">
+    <h2>Berita Teknologi</h2>
+    <img src="teknologi.jpg" alt="Teknologi">
+    <p>
+      Perusahaan teknologi raksasa asal Amerika Serikat baru saja meluncurkan ponsel pintar generasi terbaru...
+    </p>
+    <p>
+      Di Indonesia, antusiasme masyarakat terhadap produk ini cukup tinggi. Sejumlah toko online melaporkan bahwa pre-order...
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Portal Berita</p>
+    <p>Dibuat oleh <strong>Angga Nanda Saputra</strong></p>
+  </footer>
+
+</body>
+</html>

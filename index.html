@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Berita</title>
+  <style>
+    html {
+      scroll-behavior: smooth; /* biar scroll halus */
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: white;
+      color: #222;
+    }
+
+    /* Header */
+    header {
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 20px;
+      border-bottom: 2px solid #ddd;
+    }
+
+    header img {
+      height: 80px;
+    }
+
+    .right-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Search bar */
+    .search-bar input {
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+      width: 160px;
+    }
+
+    .search-bar button {
+      background: #cc0000;
+      border: none;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .account-btn {
+      background: none;
+      border: 2px solid #cc0000;
+      color: #cc0000;
+      padding: 6px 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    /* Navigasi */
+    nav {
+      background: #cc0000;
+      display: flex;
+      justify-content: center;
+      padding: 12px;
+      position: sticky; /* biar nempel di atas pas scroll */
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* Running text */
+    .breaking-news {
+      background: #f2f2f2;
+      color: #cc0000;
+      padding: 8px 15px;
+      font-weight: bold;
+      overflow: hidden;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .breaking-news span {
+      display: inline-block;
+      white-space: nowrap;
+      animation: slide 12s linear infinite;
+    }
+
+    @keyframes slide {
+      from { transform: translateX(100%); }
+      to { transform: translateX(-100%); }
+    }
+
+    /* Konten utama */
+    .content {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in;
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      color: #cc0000;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Sidebar bawah */
+    .sidebar {
+      background: #f9f9f9;
+      border-top: 5px solid #cc0000;
+      padding: 20px;
+    }
+
+    .sidebar h3 {
+      color: #cc0000;
+      margin-bottom: 15px;
+    }
+
+    .sidebar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+    }
+
+    .sidebar-item {
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .sidebar-item img {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .sidebar-item p {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      background: #cc0000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg" alt="CNN Logo">
+    <div class="right-header">
+      <div class="search-bar">
+        <input type="text" placeholder="Cari berita...">
+        <button>Cari</button>
+      </div>
+      <button class="account-btn">👤</button>
+    </div>
+  </header>
+
+  <!-- Navigasi -->
+  <nav>
+    <a href="#utama">Home</a>
+    <a href="#nasional">Nasional</a>
+    <a href="#olahraga">Olahraga</a>
+    <a href="#teknologi">Teknologi</a>   </nav>
+
+  <!-- Running text -->
+  <div class="breaking-news">
+    <span>BREAKING NEWS: Harga BBM berpotensi naik bulan depan | Gempa bumi guncang Sulawesi | Indonesia raih emas Olimpiade Sains Asia</span>
+  </div>
+
+  <!-- Konten -->
+  <div class="content">
+    <div id="utama" class="card">
+      <h2>Berita Utama</h2>
+      <img src="utama.jpg" alt="Berita Utama">
+      <p>
+        Jakarta — Pemerintah resmi mengumumkan kebijakan baru terkait energi terbarukan 
+        yang akan mulai diberlakukan pada tahun 2025. Kebijakan ini menargetkan pengurangan emisi karbon 
+        hingga 30% dalam kurun waktu lima tahun. Program ini mencakup pengembangan energi surya, angin, 
+        serta insentif untuk kendaraan listrik. 
+      </p>
+      <p>
+        Para ahli menilai langkah ini sebagai terobosan besar yang akan membawa Indonesia ke arah 
+        transisi energi lebih cepat. Meski demikian, tantangan seperti pendanaan, teknologi, dan 
+        kesiapan infrastruktur masih menjadi sorotan. 
+      </p>
+    </div>
+
+    <div id="nasional" class="card">
+      <h2>Berita Nasional</h2>
+      <img src="nasional.png" alt="Berita Nasional">
+      <p>
+        Surabaya — Peringatan Hari Kemerdekaan tahun ini digelar meriah di berbagai kota besar Indonesia. 
+        Di Surabaya, ribuan masyarakat turun ke jalan mengikuti pawai budaya dengan menampilkan 
+        pakaian adat, tarian, hingga musik tradisional. 
+      </p>
+      <p>
+        Acara ini juga menjadi ajang promosi kebudayaan dan UMKM lokal yang turut membuka stan kuliner 
+        serta kerajinan tangan. Pemerintah daerah berharap kegiatan semacam ini mampu memperkuat rasa 
+        nasionalisme generasi muda.
+      </p>
+    </div>
+
+    <div id="olahraga" class="card">
+      <h2>Berita Olahraga</h2>
+      <img src="olahraga.jpg" alt="Berita Olahraga">
+      <p>
+        Jakarta — Tim nasional sepak bola Indonesia berhasil melaju ke semifinal Piala Asia U-23 setelah 
+        mengalahkan lawan berat dengan skor 2-1. Gol penentu dicetak di menit akhir melalui tendangan jarak jauh. 
+      </p>
+      <p>
+        Kemenangan ini disambut suka cita oleh ribuan suporter di stadion maupun masyarakat yang menonton di rumah. 
+        Pelatih menyebut kerja sama tim dan mental juara menjadi kunci keberhasilan.
+      </p>
+    </div>
+
+    <div id="teknologi" class="card">
+      <h2>Berita Teknologi</h2>
+      <img src="teknologi.jpg" alt="Berita Teknologi">
+      <p>
+        Silicon Valley — Perusahaan raksasa teknologi global meluncurkan chip terbaru yang diklaim mampu meningkatkan 
+        performa komputasi hingga 40% lebih cepat dibanding generasi sebelumnya. Chip ini dirancang untuk mendukung 
+        kecerdasan buatan, komputasi awan, serta perangkat IoT.
+      </p>
+      <p>
+        Analis pasar memperkirakan produk ini akan menjadi tonggak baru bagi industri teknologi karena dapat mempercepat 
+        transformasi digital di berbagai sektor, termasuk kesehatan, transportasi, hingga pendidikan.
+      </p>
+    </div>
+  </div>
+
+  <!-- Sidebar bawah -->
+  <aside class="sidebar">
+    <h3>Berita Lainnya</h3>
+    <div class="sidebar-grid">
+      <div class="sidebar-item">
+        <img src="https://picsum.photos/200/120?random=1" alt="BBM">
+        <p>Harga BBM Diperkirakan Naik Bulan Depan</p>
+      </div>
+      <div class="sidebar-item">
+        <img src="https://picsum.photos/200/120?random=2" alt="Gempa">
+        <p>Gempa Bumi Guncang Wilayah Sulawesi</p>
+      </div>
+      <div class="sidebar-item">
+        <img src="https://picsum.photos/200/120?random=3" alt="Sains">
+        <p>Indonesia Juara di Olimpiade Sains Asia</p>
+      </div>
+      <div class="sidebar-item">
+        <img src="https://picsum.photos/200/120?random=4" alt="AI">
+        <p>Perkembangan AI Bikin Industri Berubah</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CNN Indonesia KW | Dibuat oleh Angga Nanda Saputra</p>
+  </footer>
+
+</body>
+</html>
